@@ -1,6 +1,6 @@
 // Builds everything the profile README shows. Runs daily from GitHub Actions.
 // To replace a project video: delete its files in assets/, change the source below, push.
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
 const CDN = "https://fiverr-res.cloudinary.com/video/upload/t_fiverr_hd/v1/video-attachments/project_item/attachment/";
@@ -12,14 +12,18 @@ const VIDEOS = {
   gymos: ["378782894783290fbd2d0140e1dfb466-1797294884363/gymos-promo"],
   ride: ["e1e55c42d85c983ab26be7acd012f0e1-1797294932712/ride-app-promo", true],
   "manhattan-lead": ["3c9759533227095ebc2cad278b5b5fb7-1797295143371/manhattan-lead-promo"],
-  "bh-contracting": ["94dd722f0fcd81e324caf6ae4977a870-1797295240718/bh-general-contracting-website-promo"],
   "affordable-seo": ["7d722ea9031ba82c84b063f39104856c-1797295353489/affordable-seo-website-promo"],
 };
-const APPS = [["QuickWorX", 6756424360], ["BrothersFix", 6756797086]];
+const RECORDED = ["98-dumpster-rental", "bh-website", "azlaan"]; // made by record.mjs
+const APPS = [["BrothersFix", 6756797086], ["QuickWorX", 6756424360]];
 const SITES = [
-  ["Allure Dispatch", "https://dispatch.alluredigital.net"],
-  ["Manhattan Lead", "https://app.manhattanlead.com"],
+  ["Allure Dispatch", "Web platform", "https://dispatch.alluredigital.net"],
+  ["Manhattan Lead", "Web platform", "https://app.manhattanlead.com"],
+  ["98 Dumpster Rental", "Website", "https://98dumpsterrental.com", "https://98dumpsterrental.com/page-sitemap.xml"],
+  ["BH General Contracting", "Website and CMS", "https://bhgeneralcontractor.com"],
 ];
+// Store screenshots in the header: [app, screenshot number]
+const SHOTS = [[6756797086, 3], [6756424360, 0], [6756797086, 4]];
 
 const missing = Object.keys(VIDEOS).filter((n) => !existsSync(`assets/${n}.webp`) || !existsSync(`assets/${n}.mp4`));
 if (process.argv.includes("--needs-media")) process.exit(missing.length ? 0 : 1);
@@ -48,6 +52,9 @@ for (const n of missing) {
   } catch (e) { console.error(n, e.message); }
 }
 
+for (const f of readdirSync("assets"))
+  if (/\.(webp|mp4)$/.test(f) && !(f.replace(/\.\w+$/, "") in VIDEOS) && !RECORDED.includes(f.replace(/\.\w+$/, ""))) rmSync(`assets/${f}`);
+
 const font = async (w) => {
   const p = `assets/fonts/inter-tight-${w}.woff2`;
   if (!existsSync(p)) await save(`https://cdn.jsdelivr.net/npm/@fontsource/inter-tight@5/files/inter-tight-latin-${w}-normal.woff2`, p);
@@ -55,42 +62,48 @@ const font = async (w) => {
 };
 const css = (await font(500)) + (await font(800)) +
   "text{font-family:T,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:500}.b{font-weight:800}";
-const glow = `<radialGradient id="g"><stop stop-color="#ff5a2c" stop-opacity=".5"/><stop offset="1" stop-color="#ff5a2c" stop-opacity="0"/></radialGradient>`;
-
-// Header
-const roles = ["Mobile apps on both stores", "Web platforms and dashboards", "APIs, data and releases"];
-writeFileSync("assets/header.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Asad Iqbal, full stack developer for web and mobile apps">
-<style>${css}
-.r{opacity:0;animation:r 12s infinite}@keyframes r{0%{opacity:0;transform:translateY(14px)}4%,30%{opacity:1;transform:none}34%,to{opacity:0;transform:translateY(-14px)}}
-.o{animation:o 14s ease-in-out infinite alternate}@keyframes o{to{transform:translate(-120px,50px)}}
-@media(prefers-reduced-motion:reduce){.r,.o{animation:none}.r0{opacity:1}}</style>
-<defs>${glow}<clipPath id="c"><rect width="1200" height="360" rx="20"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1200" height="360" fill="#08080d"/><ellipse class="o" cx="1080" cy="120" rx="460" ry="320" fill="url(#g)"/>
-<text class="b" x="60" y="176" font-size="128" letter-spacing="-4" fill="#fff">Asad Iqbal</text>
-<text x="64" y="232" font-size="32" fill="#c9c9d2">Full stack developer for web and mobile apps</text>
-${roles.map((t, i) => `<text class="r r${i} b" x="64" y="298" font-size="32" fill="#ff7a50" style="animation-delay:${i * 4}s">${t}</text>`).join("\n")}
-</g></svg>`);
-
-// Live status, straight from the App Store and the running sites
+const UA = { headers: { "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140 Safari/537.36" } };
 const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const cache = "assets/live.json";
 const state = existsSync(cache) ? JSON.parse(readFileSync(cache, "utf8")) : {};
+let apps = [];
 try {
-  const { results } = await (await get(`https://itunes.apple.com/lookup?id=${APPS.map((a) => a[1])}`)).json();
-  for (const r of results) state[r.trackId] = { v: r.version, d: r.currentVersionReleaseDate };
+  apps = (await (await get(`https://itunes.apple.com/lookup?id=${APPS.map((a) => a[1])}`)).json()).results;
+  for (const r of apps) state[r.trackId] = { v: r.version, d: r.currentVersionReleaseDate };
 } catch (e) { console.error("App Store", e.message); }
-const rows = APPS.filter(([, id]) => state[id]).map(([n, id]) => [n, `Version ${state[id].v}`, `Released ${day(state[id].d)}`, true]);
-for (const [n, url] of SITES) {
+
+// Header, with the screenshots that are on the App Store today
+try {
+  const imgs = [];
+  for (const [id, n] of SHOTS) {
+    const src = apps.find((a) => a.trackId === id)?.screenshotUrls?.[n];
+    if (src) imgs.push(Buffer.from(await (await get(src)).arrayBuffer()).toString("base64"));
+  }
+  if (imgs.length || !existsSync("assets/header.svg")) writeFileSync("assets/header.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Asad Iqbal, full stack developer for web and mobile apps">
+<style>${css}</style><defs><clipPath id="c"><rect width="1200" height="360" rx="12"/></clipPath><clipPath id="s"><rect width="146" height="330" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="360" fill="#17191e"/>
+<text class="b" x="52" y="180" font-size="98" letter-spacing="-3" fill="#fff">Asad Iqbal</text>
+<text x="56" y="232" font-size="29" fill="#c6c8ce">Full stack developer, web and mobile</text>
+${imgs.map((b, i) => `<g transform="translate(${1148 - 162 * (imgs.length - i) + 16} ${i % 2 ? 76 : 40})"><g clip-path="url(#s)"><image width="146" height="330" preserveAspectRatio="xMidYMin slice" href="data:image/jpeg;base64,${b}"/></g></g>`).join("\n")}
+</g></svg>`);
+} catch (e) { console.error("header", e.message); }
+
+// Live status
+const rows = APPS.filter(([, id]) => state[id]).map(([n, id]) => [n, "App Store and Google Play", `${state[id].v}, released ${day(state[id].d)}`, true]);
+for (const [n, kind, url, map] of SITES) {
   let up = false;
-  for (let i = 0; i < 3 && !up; i++) up = await get(url).then((r) => r.status < 500, () => false);
-  rows.push([n, "Web platform", up ? "Online" : "No response", up]);
+  for (let i = 0; i < 3 && !up; i++) up = await get(url, UA).then((r) => r.status < 500, () => false);
+  if (map) try {
+    const c = (await (await get(map, UA)).text()).match(/<loc>/g).length;
+    if (c > 1) state[n] = c;
+  } catch (e) { console.error(n, e.message); }
+  rows.push([n, state[n] ? `${kind}, ${state[n]} pages` : kind, up ? "Online" : "No response", up]);
 }
 writeFileSync(cache, JSON.stringify(state));
-const H = 100 + rows.length * 58;
+const H = 88 + rows.length * 54;
 writeFileSync("assets/live.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 ${H}" role="img" aria-label="${rows.map((r) => r.slice(0, 3).join(", ")).join("; ")}">
-<style>${css}.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){.p{animation:none}}</style>
-<rect width="1200" height="${H}" rx="20" fill="#08080d"/>
-<text class="b" x="60" y="58" font-size="30" fill="#fff">In production now</text>
-<text x="1140" y="58" font-size="24" fill="#9a9aa6" text-anchor="end">Checked ${day(Date.now())}</text>
-${rows.map(([n, a, b, up], i) => { const y = 122 + i * 58; return `<path d="M60 ${y - 37}H1140" stroke="#24242e"/><circle ${up ? 'class="p"' : ""} cx="69" cy="${y - 9}" r="8" fill="${up ? "#3ddc84" : "#6b6b76"}"/><text class="b" x="98" y="${y}" font-size="27" fill="#fff">${n}</text><text x="520" y="${y}" font-size="27" fill="#c9c9d2">${a}</text><text x="1140" y="${y}" font-size="27" fill="#c9c9d2" text-anchor="end">${b}</text>`; }).join("\n")}
+<style>${css}</style><rect width="1200" height="${H}" rx="12" fill="#17191e"/>
+<text class="b" x="52" y="54" font-size="28" fill="#fff">Live right now</text>
+<text x="1148" y="54" font-size="23" fill="#9a9da6" text-anchor="end">Checked ${day(Date.now())}</text>
+${rows.map(([n, a, b, up], i) => { const y = 112 + i * 54; return `<path d="M52 ${y - 34}H1148" stroke="#2c2f37"/><circle cx="59" cy="${y - 8}" r="7" fill="${up ? "#3fb950" : "#6e7681"}"/><text class="b" x="84" y="${y}" font-size="25" fill="#fff">${n}</text><text x="440" y="${y}" font-size="25" fill="#c6c8ce">${a}</text><text x="1148" y="${y}" font-size="25" fill="#c6c8ce" text-anchor="end">${b}</text>`; }).join("\n")}
 </svg>`);
