@@ -1,129 +1,74 @@
-<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer for web and mobile apps">
+<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile">
 
-I build React Native apps, the web platforms around them and the Node.js APIs behind both, then stay on for releases, fixes and updates. Currently Associate Software Engineer at Allure Digital, working across 10+ production applications.
+I build React Native apps and the web platforms and APIs behind them. Three of my apps are live on both the App Store and Google Play: BrothersFix, QuickWorX and Allure Dispatch. I take them all the way: EAS builds, store submission, review replies and every update after launch.
 
-**[LinkedIn](https://www.linkedin.com/in/asadiqbal-dev)** · **[Portfolio](https://m-asad-iqbal.vercel.app)** · **[Hire me on Fiverr](https://www.fiverr.com/m_asad_iqbal)** · **[Email](mailto:masadiqbal385@gmail.com)**
+[LinkedIn](https://www.linkedin.com/in/asadiqbal-dev) · [Upwork](https://www.upwork.com/freelancers/~0141dbe5026a655b4a) · [Fiverr](https://www.fiverr.com/m_asad_iqbal) · [Portfolio](https://m-asad-iqbal.vercel.app) · [masadiqbal385@gmail.com](mailto:masadiqbal385@gmail.com)
 
-<img src="assets/live.svg" width="100%" alt="Current App Store versions and website status, updated daily">
+<img src="assets/live.svg" width="100%" alt="Current app versions and website status, checked daily">
 
-## Selected work
+## Apps and platforms
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="assets/allure-dispatch.mp4"><img src="assets/allure-dispatch.webp" width="100%" alt="Allure Dispatch demo video"></a>
-
-**Allure Dispatch**<br>
-Field service platform with a scheduling calendar, live GPS crew tracking, route planning, estimates and invoices, plus an iOS app for technicians.
-
-<sub>React Native, web app, iOS</sub>
-
-[Website](https://dispatch.alluredigital.net) · [Watch demo](assets/allure-dispatch.mp4)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="assets/brothersfix.mp4"><img src="assets/brothersfix.webp" width="100%" alt="BrothersFix demo video"></a>
-
-**BrothersFix**<br>
-Operations ERP for jobs, crews, warehouse, fleet and billing, with an iOS and Android app for scanning and moving stock.
-
-<sub>React Native, ERP, QR scanning</sub>
-
-[App Store](https://apps.apple.com/us/app/brothersfix/id6756797086) · [Google Play](https://play.google.com/store/apps/details?id=com.brothersfix.brothersfix) · [Watch demo](assets/brothersfix.mp4)
-
-</td>
+<td width="50%" valign="top"><a href="assets/brothersfix.mp4"><img src="assets/brothersfix.webp" width="100%" alt="BrothersFix screens"></a><br><b>BrothersFix</b><br>ERP for an installation and logistics company, plus the warehouse app its staff use to scan, move and prep stock.<br><a href="https://apps.apple.com/us/app/brothersfix/id6756797086">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.brothersfix.brothersfix">Google Play</a> · <a href="assets/brothersfix.mp4">Video</a></td>
+<td width="50%" valign="top"><a href="assets/quickworx.mp4"><img src="assets/quickworx.webp" width="100%" alt="QuickWorX screens"></a><br><b>QuickWorX</b><br>HR app for employees: location check-in, attendance, leave requests, payslips and company news.<br><a href="https://apps.apple.com/us/app/quickworx/id6756424360">App Store</a> · <a href="https://play.google.com/store/apps/details?id=app.rork.quickworx">Google Play</a> · <a href="assets/quickworx.mp4">Video</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="assets/quickworx.mp4"><img src="assets/quickworx.webp" width="100%" alt="QuickWorX demo video"></a>
-
-**QuickWorX**<br>
-HR and workforce app: location check-in, attendance history, leave requests, payroll and company news.
-
-<sub>React Native, TypeScript, iOS, Android</sub>
-
-[App Store](https://apps.apple.com/us/app/quickworx/id6756424360) · [Google Play](https://play.google.com/store/apps/details?id=app.rork.quickworx) · [Watch demo](assets/quickworx.mp4)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="assets/gymos.mp4"><img src="assets/gymos.webp" width="100%" alt="GymOS demo video"></a>
-
-**GymOS**<br>
-Multi-tenant SaaS for gyms with several branches: memberships, billing, classes, POS, payroll and a biometric attendance agent.
-
-<sub>NestJS, Next.js, MongoDB</sub>
-
-[Watch demo](assets/gymos.mp4)
-
-</td>
+<td valign="top"><a href="assets/allure-dispatch.mp4"><img src="assets/allure-dispatch.webp" width="100%" alt="Allure Dispatch screens"></a><br><b>Allure Dispatch</b><br>Scheduling, live GPS crew tracking, routes, estimates and invoices, with a mobile app for the field.<br><a href="https://apps.apple.com/us/app/allure-dispatch/id6815831551">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.allure.dispatch">Google Play</a> · <a href="https://dispatch.alluredigital.net">Web</a> · <a href="assets/allure-dispatch.mp4">Video</a></td>
+<td valign="top"><a href="assets/manhattan-lead.mp4"><img src="assets/manhattan-lead.webp" width="100%" alt="Manhattan Lead screens"></a><br><b>Manhattan Lead</b><br>Tracks lead paint violations from NYC HPD data, books inspections and gives each property client a portal.<br><a href="https://app.manhattanlead.com">Website</a> · <a href="assets/manhattan-lead.mp4">Video</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="assets/ride.mp4"><img src="assets/ride.webp" width="100%" alt="RIDE demo video"></a>
-
-**RIDE**<br>
-Ride-hailing where passengers offer a fare and pick a driver, with live tracking and an admin panel for driver verification.
-
-<sub>React Native, Node.js, MongoDB, Maps</sub>
-
-[Watch demo](assets/ride.mp4)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="assets/manhattan-lead.mp4"><img src="assets/manhattan-lead.webp" width="100%" alt="Manhattan Lead demo video"></a>
-
-**Manhattan Lead**<br>
-Compliance platform that tracks lead paint violations from NYC HPD data, books inspections and gives each client a portal.
-
-<sub>React, Node.js, dashboards</sub>
-
-[Website](https://app.manhattanlead.com) · [Watch demo](assets/manhattan-lead.mp4)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="assets/bh-contracting.mp4"><img src="assets/bh-contracting.webp" width="100%" alt="BH General Contracting demo video"></a>
-
-**BH General Contracting**<br>
-Contractor website with a custom CMS, so the owner edits pages, posts, media and SEO without a developer.
-
-<sub>Custom CMS, web design, SEO</sub>
-
-[Watch demo](assets/bh-contracting.mp4)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="assets/affordable-seo.mp4"><img src="assets/affordable-seo.webp" width="100%" alt="Affordable SEO demo video"></a>
-
-**Affordable SEO**<br>
-Website for a San Diego SEO agency covering 30+ services, with package pricing and a lead form.
-
-<sub>Responsive design, on-page SEO</sub>
-
-[Watch demo](assets/affordable-seo.mp4)
-
-</td>
+<td valign="top"><a href="assets/gymos.mp4"><img src="assets/gymos.webp" width="100%" alt="GymOS screens"></a><br><b>GymOS</b><br>My own product. Gym software for several branches: members, billing, classes, POS, payroll and biometric attendance.<br><a href="assets/gymos.mp4">Video</a></td>
+<td valign="top"><a href="assets/ride.mp4"><img src="assets/ride.webp" width="100%" alt="RIDE screens"></a><br><b>RIDE</b><br>Passengers offer a fare and pick a driver. Live tracking, plus an admin panel that verifies drivers.<br><a href="assets/ride.mp4">Video</a></td>
 </tr>
 </table>
 
-Most of this code belongs to clients or is private. Ask me and I'll walk you through how any of it is built.
+## Websites
 
-## Stack
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://98dumpsterrental.com"><img src="assets/98-dumpster-rental.webp" width="100%" alt="98 Dumpster Rental website"></a><br><b>98 Dumpster Rental</b><br>WordPress and Elementor site with 100+ local pages across South Florida counties, built to rank town by town.<br><a href="https://98dumpsterrental.com">Website</a> · <a href="https://98dumpsterrental.com/service-areas/">All areas</a></td>
+<td width="50%" valign="top"><a href="https://bhgeneralcontractor.com"><img src="assets/bh-website.webp" width="100%" alt="BH General Contracting website"></a><br><b>BH General Contracting</b><br>Next.js site with AVault, a CMS I built so the owner can edit pages, posts, media and SEO alone.<br><a href="https://bhgeneralcontractor.com">Website</a></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/m-asad-iqbal-07/azlaan"><img src="assets/azlaan.webp" width="100%" alt="Azlaan Building Services website"></a><br><b>Azlaan Building Services</b><br>Next.js, TypeScript and GSAP site for a Gold Coast tiling and renovation company.<br><a href="https://github.com/m-asad-iqbal-07/azlaan">Code</a></td>
+<td valign="top"><a href="assets/affordable-seo.mp4"><img src="assets/affordable-seo.webp" width="100%" alt="Affordable SEO website"></a><br><b>Affordable SEO</b><br>San Diego agency site: 30+ services, industry pages, package pricing and a lead form.<br><a href="assets/affordable-seo.mp4">Video</a></td>
+</tr>
+</table>
 
-| | |
+## More work
+
+| Project | What I did |
 |---|---|
-| **Mobile** | React Native, Expo, EAS Build, Redux, Firebase, App Store and Google Play releases |
-| **Web** | React, Next.js, TypeScript, JavaScript, WordPress, Elementor, Bricks Builder |
-| **Backend** | Node.js, Express, NestJS, REST APIs, webhooks |
-| **Data** | PostgreSQL, MongoDB, Redis |
+| [Nujum](https://play.google.com/store/apps/details?id=com.najumalrabie.admin) | Admin, partner and technician apps on one Firebase backend, released on Google Play |
+| [Meerak EMS](https://play.google.com/store/apps/details?id=com.mamoonsafdar.MBB) | Employee app with chat, attendance and tasks, on Google Play |
+| TBB, Try Before Buy | Shopping app with AI virtual try-on |
+| ArmanFxPamm | Trading and investment app for web and Android |
+| iYurek | Architecture refactor of one feature in a live finance app |
+| Closely | Email warm-up module inside the wider platform |
+| [Agri Diagnosis](https://github.com/m-asad-iqbal-07/Agri-Diagnosis) | Crop disease detection from a photo, in English and Urdu |
+| [Weatherly](https://github.com/m-asad-iqbal-07/weatherly-app) | Weather app in React Native and Expo |
+| ResQNet, SkinPixa | R&D builds: disaster coordination, and on-device image analysis |
 
-Open to React Native and full stack roles, and to freelance projects. [Send me an email](mailto:masadiqbal385@gmail.com).
+## Experience
+
+**Allure Digital**, Associate Software Developer<br>
+Aug 2025 to present, full time<br>
+Mobile apps in React Native, Expo and TypeScript, store releases, AWS and REST API integrations, and client WordPress sites.
+
+**Gellf Academy**, Web Developer<br>
+Jul 2022 to Jan 2024, part time<br>
+Responsive sites and front ends in React and JavaScript, with faster page loads and cleaner on-page SEO.
+
+## Education
+
+**University of Mianwali**, BS Software Engineering, 2021 to 2025<br>
+**Jinnah School and College**, FSc Pre-Engineering, 2019 to 2021, grade A+
+
+## What I use
+
+**Mobile:** React Native, Expo, EAS Build, Redux, Firebase<br>
+**Web:** React, Next.js, TypeScript, WordPress, Elementor, Bricks<br>
+**Backend:** Node.js, Express, NestJS, PostgreSQL, MongoDB, Redis, AWS
+
+Most client code is private. If you want to know how something here works, email me.
