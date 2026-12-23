@@ -44,7 +44,7 @@ for (const name of todo) {
     await page.close();
     const input = ["-v", "error", "-y", "-framerate", String(FPS), "-i", `${dir}/%04d.jpg`];
     execFileSync("ffmpeg", [...input, "-c:v", "libx264", "-crf", "25", "-pix_fmt", "yuv420p", "-movflags", "+faststart", `assets/${name}.mp4`]);
-    execFileSync("ffmpeg", [...input, "-vf", "fps=10,scale=560:315:flags=lanczos", "-c:v", "libwebp_anim", "-q:v", "45", "-compression_level", "5", "-loop", "0", `assets/${name}.webp`]);
+    execFileSync("ffmpeg", [...input, "-vf", "fps=12,scale=840:-2:flags=lanczos", "-c:v", "libwebp_anim", "-q:v", "76", "-compression_level", "5", "-loop", "0", `assets/${name}.webp`]);
   } catch (e) { console.error(name, e.message); }
   rmSync(dir, { recursive: true, force: true });
 }
