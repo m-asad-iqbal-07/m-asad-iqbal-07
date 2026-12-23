@@ -15,15 +15,14 @@ const VIDEOS = {
   "affordable-seo": ["7d722ea9031ba82c84b063f39104856c-1797295353489/affordable-seo-website-promo"],
 };
 const RECORDED = ["98-dumpster-rental", "bh-website", "azlaan"]; // made by record.mjs
-const APPS = [["BrothersFix", 6756797086], ["QuickWorX", 6756424360]];
+const APPS = [["BrothersFix", 6756797086], ["QuickWorX", 6756424360], ["Allure Dispatch", 6815831551]];
 const SITES = [
-  ["Allure Dispatch", "Web platform", "https://dispatch.alluredigital.net"],
   ["Manhattan Lead", "Web platform", "https://app.manhattanlead.com"],
   ["98 Dumpster Rental", "Website", "https://98dumpsterrental.com", "https://98dumpsterrental.com/page-sitemap.xml"],
   ["BH General Contracting", "Website and CMS", "https://bhgeneralcontractor.com"],
 ];
 // Store screenshots in the header: [app, screenshot number]
-const SHOTS = [[6756797086, 3], [6756424360, 0], [6756797086, 4]];
+const SHOTS = [[6756797086, 3], [6756424360, 0], [6815831551, 0]];
 
 const missing = Object.keys(VIDEOS).filter((n) => !existsSync(`assets/${n}.webp`) || !existsSync(`assets/${n}.mp4`));
 if (process.argv.includes("--needs-media")) process.exit(missing.length ? 0 : 1);
