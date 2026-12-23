@@ -25,12 +25,13 @@ for (const name of todo) {
     let f = 0;
     const shot = () => page.screenshot({ path: `${dir}/${String(f++).padStart(4, "0")}.jpg`, type: "jpeg", quality: 88 });
     for (const [url, dist] of SITES[name]) {
-      await page.goto(url, { waitUntil: "load", timeout: 60000 });
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
+      await page.waitForTimeout(5000);
       // Load lazy images first, then go back to the top
       for (let y = 0; y < dist + 900; y += 400) { await page.mouse.wheel(0, 400); await page.waitForTimeout(150); }
-      await page.goto(url, { waitUntil: "load", timeout: 60000 });
+      await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60000 });
       await page.evaluate(() => { history.scrollRestoration = "manual"; document.documentElement.style.scrollBehavior = "auto"; scrollTo(0, 0); });
-      await page.waitForTimeout(3000);
+      await page.waitForTimeout(6000);
       for (let i = 0; i < FPS; i++) await shot();
       const n = Math.round((dist / 520) * FPS);
       for (let i = 1; i <= n; i++) {
