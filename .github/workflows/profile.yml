@@ -12,17 +12,27 @@ concurrency: profile
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - name: Install ffmpeg when a preview is missing
         run: node scripts/build.mjs --needs-media && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg || true
+      - name: Record the websites when a recording is missing
+        if: hashFiles('assets/98-dumpster-rental.webp') == '' || hashFiles('assets/bh-website.webp') == '' || hashFiles('assets/azlaan.webp') == ''
+        continue-on-error: true
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          git clone -q --depth 1 https://github.com/m-asad-iqbal-07/azlaan.git /tmp/azlaan
+          (cd /tmp/azlaan && npm ci --silent && npx next build && (npx next start -p 3000 > /dev/null 2>&1 &)) || true
+          npm install --silent --no-save --no-package-lock playwright-core@1
+          sleep 5
+          node scripts/record.mjs
       - run: node scripts/build.mjs
       - name: Save changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add -A assets
           git diff --cached --quiet && exit 0
           git commit -qm "Update profile"
           git pull -q --rebase
