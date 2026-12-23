@@ -1,12 +1,23 @@
 <img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile">
 
-I build React Native apps and the web platforms and APIs behind them. Three of my apps are live on both the App Store and Google Play: BrothersFix, QuickWorX and Allure Dispatch. I take them all the way: EAS builds, store submission, review replies and every update after launch.
+<p align="center">
+<a href="mailto:masadiqbal385@gmail.com"><img src="assets/link-email.svg" width="32%" alt="Email"></a>
+<a href="https://www.linkedin.com/in/asadiqbal-dev"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://www.upwork.com/freelancers/~0141dbe5026a655b4a"><img src="assets/link-upwork.svg" width="32%" alt="Upwork"></a>
+<br>
+<a href="https://www.fiverr.com/m_asad_iqbal"><img src="assets/link-fiverr.svg" width="32%" alt="Fiverr"></a>
+<a href="https://m-asad-iqbal.vercel.app"><img src="assets/link-portfolio.svg" width="32%" alt="Portfolio"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/asadiqbal-dev) · [Upwork](https://www.upwork.com/freelancers/~0141dbe5026a655b4a) · [Fiverr](https://www.fiverr.com/m_asad_iqbal) · [Portfolio](https://m-asad-iqbal.vercel.app) · [masadiqbal385@gmail.com](mailto:masadiqbal385@gmail.com)
+I build React Native apps and the web platforms and APIs behind them. BrothersFix, QuickWorX and Allure Dispatch are live on both stores. I take them all the way: EAS builds, store submission, review replies and every update after launch.
+
+<h3><img src="assets/title-do.svg" width="100%" alt="What I do"></h3>
+
+<img src="assets/do.svg" width="100%" alt="Mobile apps, store releases, web platforms, backend and data, business websites">
 
 <img src="assets/live.svg" width="100%" alt="Current app versions and website status, checked daily">
 
-## Apps and platforms
+<h3><img src="assets/title-apps.svg" width="100%" alt="Apps and platforms"></h3>
 
 <table>
 <tr>
@@ -23,7 +34,7 @@ I build React Native apps and the web platforms and APIs behind them. Three of m
 </tr>
 </table>
 
-## Websites
+<h3><img src="assets/title-sites.svg" width="100%" alt="Websites"></h3>
 
 <table>
 <tr>
@@ -36,7 +47,7 @@ I build React Native apps and the web platforms and APIs behind them. Three of m
 </tr>
 </table>
 
-## More work
+<h3><img src="assets/title-more.svg" width="100%" alt="More work"></h3>
 
 | Project | What I did |
 |---|---|
@@ -50,25 +61,8 @@ I build React Native apps and the web platforms and APIs behind them. Three of m
 | [Weatherly](https://github.com/m-asad-iqbal-07/weatherly-app) | Weather app in React Native and Expo |
 | ResQNet, SkinPixa | R&D builds: disaster coordination, and on-device image analysis |
 
-## Experience
+<h3><img src="assets/title-cv.svg" width="100%" alt="Experience and education"></h3>
 
-**Allure Digital**, Associate Software Developer<br>
-Aug 2025 to present, full time<br>
-Mobile apps in React Native, Expo and TypeScript, store releases, AWS and REST API integrations, and client WordPress sites.
+<img src="assets/cv.svg" width="100%" alt="Allure Digital, Associate Software Developer, Aug 2025 to now. Gellf Academy, Web Developer, Jul 2022 to Jan 2024. University of Mianwali, BS Software Engineering, 2021 to 2025. Jinnah School and College, FSc Pre-Engineering, 2019 to 2021.">
 
-**Gellf Academy**, Web Developer<br>
-Jul 2022 to Jan 2024, part time<br>
-Responsive sites and front ends in React and JavaScript, with faster page loads and cleaner on-page SEO.
-
-## Education
-
-**University of Mianwali**, BS Software Engineering, 2021 to 2025<br>
-**Jinnah School and College**, FSc Pre-Engineering, 2019 to 2021, grade A+
-
-## What I use
-
-**Mobile:** React Native, Expo, EAS Build, Redux, Firebase<br>
-**Web:** React, Next.js, TypeScript, WordPress, Elementor, Bricks<br>
-**Backend:** Node.js, Express, NestJS, PostgreSQL, MongoDB, Redis, AWS
-
-Most client code is private. If you want to know how something here works, email me.
+Most client code is private. If you want to know how something here works, [email me](mailto:masadiqbal385@gmail.com).
