@@ -1,8 +1,10 @@
-<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile. Ships to the App Store, Google Play and the web.">
+<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile. Three apps live on both stores.">
 
 <a href="mailto:masadiqbal385@gmail.com"><img src="assets/link-email.svg" width="20%" alt="Email"></a><a href="https://www.linkedin.com/in/asadiqbal-dev"><img src="assets/link-linkedin.svg" width="20%" alt="LinkedIn"></a><a href="https://www.upwork.com/freelancers/~0141dbe5026a655b4a"><img src="assets/link-upwork.svg" width="20%" alt="Upwork"></a><a href="https://www.fiverr.com/m_asad_iqbal"><img src="assets/link-fiverr.svg" width="20%" alt="Fiverr"></a><a href="https://m-asad-iqbal.vercel.app"><img src="assets/link-portfolio.svg" width="20%" alt="Portfolio"></a>
 
 I build React Native apps and the web platforms and APIs behind them. I also do the last mile: EAS builds, store submission, review replies and every update after launch.
+
+<img src="assets/map.svg" width="100%" alt="Route map of projects: mobile apps, web platforms and websites">
 
 <img src="assets/live.svg" width="100%" alt="Current app versions and website status, checked daily">
 
