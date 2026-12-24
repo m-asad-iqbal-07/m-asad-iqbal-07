@@ -1,18 +1,27 @@
-<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile. Three apps live on both stores.">
+<img src="assets/header.svg" width="100%" alt="Asad Iqbal, full stack developer, web and mobile">
 
-<a href="mailto:masadiqbal385@gmail.com"><img src="assets/link-email.svg" width="20%" alt="Email"></a><a href="https://www.linkedin.com/in/asadiqbal-dev"><img src="assets/link-linkedin.svg" width="20%" alt="LinkedIn"></a><a href="https://www.upwork.com/freelancers/~0141dbe5026a655b4a"><img src="assets/link-upwork.svg" width="20%" alt="Upwork"></a><a href="https://www.fiverr.com/m_asad_iqbal"><img src="assets/link-fiverr.svg" width="20%" alt="Fiverr"></a><a href="https://m-asad-iqbal.vercel.app"><img src="assets/link-portfolio.svg" width="20%" alt="Portfolio"></a>
+<p align="center">
+<a href="mailto:masadiqbal385@gmail.com"><img src="assets/link-email.svg" width="32%" alt="Email"></a>
+<a href="https://www.linkedin.com/in/asadiqbal-dev"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://www.upwork.com/freelancers/~0141dbe5026a655b4a"><img src="assets/link-upwork.svg" width="32%" alt="Upwork"></a>
+<br>
+<a href="https://www.fiverr.com/m_asad_iqbal"><img src="assets/link-fiverr.svg" width="32%" alt="Fiverr"></a>
+<a href="https://m-asad-iqbal.vercel.app"><img src="assets/link-portfolio.svg" width="32%" alt="Portfolio"></a>
+</p>
 
-I build React Native apps and the web platforms and APIs behind them. I also do the last mile: EAS builds, store submission, review replies and every update after launch.
+I build React Native apps and the web platforms and APIs behind them. BrothersFix, QuickWorX and Allure Dispatch are live on both stores. I take them all the way: EAS builds, store submission, review replies and every update after launch.
 
-<img src="assets/map.svg" width="100%" alt="Route map of projects: mobile apps, web platforms and websites">
+<h3><img src="assets/title-do.svg" width="100%" alt="What I do"></h3>
+
+<img src="assets/do.svg" width="100%" alt="Mobile apps, store releases, web platforms, backend and data, business websites">
 
 <img src="assets/live.svg" width="100%" alt="Current app versions and website status, checked daily">
 
-## Commits
+<h3><img src="assets/title-commits.svg" width="100%" alt="Commits"></h3>
 
-<img src="assets/commits.svg" width="100%" alt="Contributions in the last year, updated every few hours">
+<img src="assets/commits.svg" width="100%" alt="Contributions in the last year, one square per day, updated every few hours">
 
-## Apps and platforms
+<h3><img src="assets/title-apps.svg" width="100%" alt="Apps and platforms"></h3>
 
 <table>
 <tr>
@@ -29,7 +38,7 @@ I build React Native apps and the web platforms and APIs behind them. I also do 
 </tr>
 </table>
 
-## Websites
+<h3><img src="assets/title-sites.svg" width="100%" alt="Websites"></h3>
 
 <table>
 <tr>
@@ -42,7 +51,7 @@ I build React Native apps and the web platforms and APIs behind them. I also do 
 </tr>
 </table>
 
-## Also shipped
+<h3><img src="assets/title-more.svg" width="100%" alt="More work"></h3>
 
 | Project | What I did |
 |---|---|
@@ -56,10 +65,8 @@ I build React Native apps and the web platforms and APIs behind them. I also do 
 | [Weatherly](https://github.com/m-asad-iqbal-07/weatherly-app) | Weather app in React Native and Expo |
 | ResQNet, SkinPixa | R&D builds: disaster coordination, and on-device image analysis |
 
-## Experience and education
+<h3><img src="assets/title-cv.svg" width="100%" alt="Experience and education"></h3>
 
 <img src="assets/cv.svg" width="100%" alt="Allure Digital, Associate Software Developer, Aug 2025 to now. Gellf Academy, Web Developer, Jul 2022 to Jan 2024. University of Mianwali, BS Software Engineering, 2021 to 2025. Jinnah School and College, FSc Pre-Engineering, 2019 to 2021.">
-
-**Tools:** React Native, Expo, TypeScript, Redux, Firebase, React, Next.js, Node.js, Express, NestJS, PostgreSQL, MongoDB, Redis, AWS, WordPress, Elementor, Bricks
 
 Most client code is private. If you want to know how something here works, [email me](mailto:masadiqbal385@gmail.com).
